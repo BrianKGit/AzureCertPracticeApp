@@ -1,0 +1,16 @@
+{
+  "name": "AzQuest — Azure Cert Practice",
+  "short_name": "AzQuest",
+  "description": "Gamified practice for Azure & Microsoft certification exams",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a1929",
+  "theme_color": "#0a1929",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

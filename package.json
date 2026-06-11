@@ -1,0 +1,10 @@
+{
+  "name": "azquest",
+  "version": "1.0.0",
+  "description": "Gamified PWA for Azure & Microsoft certification practice",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "npx -y serve -l 5500 ."
+  }
+}
